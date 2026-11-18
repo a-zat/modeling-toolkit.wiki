@@ -12,7 +12,7 @@ On Windows and Linux, read Ctrl for ⌘ and Alt for ⌥. Keys typed in a text fi
 | ⌘S / ⇧⌘S | Save / Save as |
 | ⌘Z | Undo |
 | ⇧⌘Z or ⌘Y (Ctrl+Y or Ctrl+Shift+Z) | Redo |
-| ⌘X / ⌘C / ⌘V | Cut / copy / paste |
+| ⌘X / ⌘C / ⌘V | Cut / copy / paste; what is pasted follows the pointer until a click places it, Esc takes it out |
 | ⌫, ⌘⌫, Delete | Delete the selection |
 | ⌘K | Command palette: every command by name |
 | Esc | Stops what the tool is doing; otherwise brings what the outline shows in front of the rest back among it; otherwise leaves the block being edited |
@@ -51,7 +51,7 @@ On Windows and Linux, read Ctrl for ⌘ and Alt for ⌥. Keys typed in a text fi
 |---|---|
 | Square, at a corner | Move anywhere, snapping to points, edges and faces |
 | Diamond, at the middle of an edge | Move along X, Y or Z only |
-| Curved arrow, lying on a face | Turn around the normal of that face, snapping to 90° and steps of 15° |
+| Curved arrow, lying on a face | Turn around the normal of that face, snapping to 90°, to the angles that leave it square with the axes, and to steps of 15° |
 
 Only the handles the box does not hide are shown.
 
