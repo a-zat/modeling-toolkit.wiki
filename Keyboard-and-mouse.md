@@ -27,6 +27,9 @@ On Windows and Linux, read Ctrl for ⌘ and Alt for ⌥. Keys typed in a text fi
 | ⌘ drag | Select in a window: left to right takes what is wholly inside, right to left what it touches |
 | Click | Select (select tool) |
 | Double click | Enter a component to edit its block |
+| ⇧ click on a component | Select the innermost component under the pointer, entering the blocks around it; Esc leaves them one by one |
+| W A S D | Glide the camera over the ground: forward, left, back, right (⇧ faster) |
+| Q / E | Turn the camera around the vertical through the point it looks at |
 | Right click | Menu of what can be done with what is under the pointer |
 | Click on the ViewCube | Turn to that view |
 
@@ -50,10 +53,14 @@ On Windows and Linux, read Ctrl for ⌘ and Alt for ⌥. Keys typed in a text fi
 | Handle | Drag to |
 |---|---|
 | Square, at a corner | Move anywhere, snapping to points, edges and faces |
-| Diamond, at the middle of an edge | Move along X, Y or Z only |
+| Square, at the middle of the face | Move along X, Y or Z only |
 | Curved arrow, lying on a face | Turn around the normal of that face, snapping to 90°, to the angles that leave it square with the axes, and to steps of 15° |
 
-Only the handles the box does not hide are shown.
+The handles show only on the face of the box under the pointer, as in SketchUp: its four corners, the square at its middle and the arrow. Off the box, and from inside it, none show.
+
+## Snapping
+
+The pointer snaps to endpoints, middles of edges, points on edges and faces, the origin, the axes, guides, and the centre of a circle or an arc pointed at lately (or of one around a face pointed at), shown by a cross.
 
 ## Walking
 

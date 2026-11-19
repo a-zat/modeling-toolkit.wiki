@@ -4,7 +4,7 @@ The tool column, top to bottom. The hint at the bottom of the window always says
 
 | Tool | Use |
 |---|---|
-| Select | Click to select, double click to enter a component, drag the handles to move or turn. |
+| Select | Click to select, double click to enter a component, ⇧ click to reach the innermost one, drag the handles of the face under the pointer to move or turn. |
 | Interact | Click a door, a drawer or anything animated to open or close it. |
 | Line | Click from point to point; type a length; the arrows or X Y Z lock an axis. |
 | Rectangle | Click a corner, then the opposite one, or type the size (`1200, 800`). |
@@ -18,3 +18,18 @@ The tool column, top to bottom. The hint at the bottom of the window always says
 | Paint | Pick a material and click the faces to paint. |
 | Tape Measure | Click two points to measure, or an edge and a distance for a guide line. |
 | Simplify | Double click a component to simplify its meshes, with a preview before and after. |
+
+## Outline
+
+Right click on a node:
+
+| Item | Does |
+|---|---|
+| Rename (F2, double click) | Renames it; a block used in one place only is renamed with it |
+| New block inside | Adds an empty block in it, named at once |
+| Duplicate | Adds a copy next to it, placing the same block |
+| Move out of … | Moves a component out of the block it is in, one level up |
+| Edit block | Enters its block, as a double click in the 3D view |
+| Show / Hide | Same as its eye |
+
+Drag a component onto another node to move it into that block, or below the rows to move it into the project; it stays where it is in the model.
