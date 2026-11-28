@@ -7,7 +7,7 @@
 | `mtk info` | Versions of the toolkit and of its geometry kernel |
 | `mtk convert IN OUT` | Convert a model; the extension of OUT chooses the format (`.mtk`, `.glb`, `.gltf`) |
 | `mtk stats FILE` | What a model holds and how large it is |
-| `mtk tree FILE [--depth N]` | The structure of a model and the path of each entity, to name them in `mtk edit` |
+| `mtk tree FILE [--depth N]` | The structure of a model and the path of each entity, to name them in `mtk edit`, with the layer of each, its anchors and what each component follows |
 | `mtk make box\|cylinder\|sphere\|cone\|torus … OUT` | A shape of exact geometry |
 | `mtk combine union\|subtract\|intersect A B OUT` | A boolean operation between two shapes |
 | `mtk simplify IN OUT [options]` | Simplify the meshes of a model (weld, small pieces, smoothing, reduction, normals) |
@@ -15,7 +15,7 @@
 
 ## mtk edit
 
-Each operation is one argument, applied in order. PATH names an entity as `mtk tree` shows it; `.` is the model.
+Each operation is one argument, applied in order. PATH names an entity as `mtk tree` shows it; `.` is the model. Entities of the same name are told apart as `#2`, `#3`, as `mtk tree` shows them.
 
 | Operation | Does |
 |---|---|
@@ -24,7 +24,11 @@ Each operation is one argument, applied in order. PATH names an entity as `mtk t
 | `rotate=PATH@DEGREES` | Turn an entity around the vertical through the middle of its bottom |
 | `rename=PATH@NAME` | Rename an entity |
 | `hide=PATH`, `show=PATH` | Hide or show an entity |
+| `layer=PATH@NAME` | Put an entity on a layer, made if the model has none of that name; an empty NAME puts it on none |
 | `delete=PATH` | Delete an entity |
+| `anchor=PATH@NAME,X,Y,Z[,DEGREES][,local]` | Add an anchor to a component, at a point of the model, facing a direction (degrees from X around the vertical); with `local`, in the coordinates of its block |
+| `view=PATH@NAME,X,Y,Z[,DEGREES][,local]` | Add a point of view to a component: the eyes at the point, looking that way |
+| `attach=PATH@ANCHOR`, `detach=PATH` | Make a component follow an anchor, the path of the anchor beginning where the component is; or stop it |
 | `simplify=PATH@PRESET` | Simplify an entity: `clean-up`, `fewer-lines`, `furniture-at-room-scale`, `background-object` |
 
 Example: bring a chair into a room, simplify it, turn it and move it.
