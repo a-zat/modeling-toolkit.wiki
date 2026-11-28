@@ -2,7 +2,7 @@
 
 A desktop application and a command line for importing, editing and exporting 3D models, built on OpenCASCADE. Models are measured in millimetres, with Z up.
 
-![The application with a component selected: the tool column on the left, the outline and the properties on the right](images/overview-with-edges.png)
+![The application with a component selected: the tool column on the left, the outline and the properties on the right](images/overview-studio.png)
 
 This wiki is the user manual. It is also the reference the code is checked against: every shortcut and gesture is listed in one place, so that a new one can be checked for clashes before it is added.
 
